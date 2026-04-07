@@ -1,0 +1,375 @@
+```html
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>แนวทางพัฒนานวัตกรรม Blended Learning + GPAS 5 Steps + PBL บน Moodle (วิทยาการคำนวณ ม.4)</title>
+  <style>
+    body {
+      font-family: "Sarabun", "Tahoma", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f7fb;
+      color: #222;
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(135deg, #283593, #5c6bc0);
+      color: #fff;
+      padding: 24px 32px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.7rem;
+    }
+    header p {
+      margin: 6px 0 0;
+      font-size: 0.95rem;
+      opacity: 0.95;
+    }
+    main {
+      max-width: 1100px;
+      margin: 24px auto 40px;
+      padding: 0 16px;
+    }
+    section {
+      background: #fff;
+      margin-bottom: 20px;
+      padding: 20px 24px;
+      border-radius: 12px;
+      box-shadow: 0 1px 6px rgba(0,0,0,0.1);
+    }
+    section h2 {
+      margin-top: 0;
+      font-size: 1.3rem;
+      color: #283593;
+      border-left: 4px solid #5c6bc0;
+      padding-left: 10px;
+    }
+    section h3 {
+      margin-top: 14px;
+      font-size: 1.05rem;
+      color: #3949ab;
+    }
+    p {
+      margin: 6px 0 10px;
+      font-size: 0.95rem;
+    }
+    .tagline {
+      font-size: 0.9rem;
+      color: #e8eaf6;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      font-size: 0.8rem;
+      border-radius: 999px;
+      background: #e8eaf6;
+      color: #283593;
+      margin-left: 6px;
+    }
+    .grid-two {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 10px;
+    }
+    .card-soft {
+      background: #f9fbff;
+      border-radius: 10px;
+      padding: 10px 12px;
+      border: 1px solid #e0e4ff;
+      font-size: 0.9rem;
+    }
+    .highlight {
+      background: #fff8e1;
+      border-left: 4px solid #ffb300;
+      padding: 8px 10px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      margin-top: 8px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 6px 0 8px;
+      font-size: 0.95rem;
+    }
+    li {
+      margin-bottom: 4px;
+    }
+    .step-box {
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-bottom: 10px;
+      background: #f3f5ff;
+      border: 1px solid #c5cae9;
+      font-size: 0.9rem;
+    }
+    .step-title {
+      font-weight: bold;
+      color: #283593;
+      margin-bottom: 4px;
+    }
+    .pill {
+      display: inline-block;
+      padding: 2px 8px;
+      font-size: 0.75rem;
+      border-radius: 999px;
+      margin-right: 4px;
+    }
+    .pill-moodle { background: #e1f5fe; color: #01579b; }
+    .pill-gpas { background: #ede7f6; color: #4a148c; }
+    .pill-pbl { background: #e8f5e9; color: #1b5e20; }
+    .lo-box {
+      background: #f9fbe7;
+      border-radius: 8px;
+      border: 1px solid #dce775;
+      padding: 10px 12px;
+      font-size: 0.9rem;
+      margin-top: 8px;
+    }
+    .ref-list {
+      font-size: 0.85rem;
+      line-height: 1.5;
+    }
+    .ref-list li {
+      margin-bottom: 6px;
+    }
+    a {
+      color: #1e88e5;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.8rem;
+      color: #666;
+      margin-bottom: 24px;
+    }
+    @media (max-width: 600px) {
+      header, main {
+        padding-left: 12px;
+        padding-right: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>แนวทางพัฒนานวัตกรรม Blended Learning + GPAS 5 Steps + PBL บน Moodle</h1>
+  <p class="tagline">
+    รายวิชา “วิทยาการคำนวณ ม.4” เรื่อง การแก้ปัญหาและขั้นตอนวิธี ตามหลักสูตร สสวท. กระทรวงศึกษาธิการ
+    <span class="badge">ครูผู้สอนผ่าน Moodle</span>
+  </p>
+</header>
+
+<main>
+
+  <!-- ภาพรวมและเป้าหมาย -->
+  <section>
+    <h2>1. ภาพรวมและเป้าหมายของนวัตกรรม</h2>
+    <p>
+      นวัตกรรมนี้ใช้ Moodle เป็นฐานในการจัดการเรียนรู้แบบผสมผสาน (Blended Learning) ผสานกับการจัดการเรียนรู้เชิงรุกโดยใช้แนวคิด GPAS 5 Steps และปัญหาเป็นฐาน (PBL) เพื่อพัฒนาความสามารถในการแก้ปัญหาและออกแบบขั้นตอนวิธีของนักเรียน ม.4 ตามมาตรฐาน สสวท. [web:86][web:88][web:91][web:95][web:98][web:93].
+    </p>
+    <div class="grid-two">
+      <div class="card-soft">
+        <span class="pill pill-moodle">Moodle</span>
+        <strong>บทบาทของ Moodle</strong><br>
+        ใช้เป็นโครงหลักของหน่วย “การแก้ปัญหาและขั้นตอนวิธี” แบ่งเป็นบทเรียนออนไลน์ กิจกรรม PBL และแบบประเมินก่อน–หลัง พร้อมเก็บข้อมูล log เพื่องานวิจัยและการพัฒนาคุณภาพการสอน [web:90][web:93][web:98].
+      </div>
+      <div class="card-soft">
+        <span class="pill pill-gpas">GPAS 5 Steps</span>
+        <span class="pill pill-pbl">PBL</span><br>
+        <strong>บทบาทของ GPAS + PBL</strong><br>
+        ใช้ปัญหาจริงเป็นตัวตั้ง ให้ผู้เรียนสืบค้น วิเคราะห์ ลงมือสร้างขั้นตอนวิธี สื่อสาร และสะท้อนคิดครบทั้ง 5 ขั้นของ GPAS ซึ่งสอดคล้องกับแนวทางการคิดขั้นสูงที่ สพฐ./สสวท. ส่งเสริม [web:81][web:82][web:83][web:96].
+      </div>
+    </div>
+    <div class="highlight">
+      เป้าหมายหลัก: พัฒนารูปแบบการสอนที่ทำให้ผู้เรียน “เข้าใจปัญหา กำหนดขั้นตอนวิธี และอธิบายเหตุผลของวิธีคิดได้” ไม่ใช่แค่จำวิธีเขียนโค้ด
+    </div>
+  </section>
+
+  <!-- กำหนดกรอบหลักสูตรและผลลัพธ์การเรียนรู้ -->
+  <section>
+    <h2>2. เริ่มจากกรอบหลักสูตรและผลลัพธ์การเรียนรู้ (LOs)</h2>
+
+    <h3>2.1 อ้างอิงหลักสูตรและคู่มือ สสวท.</h3>
+    <ul>
+      <li>
+        ตรวจสอบมาตรฐาน/ตัวชี้วัด วิทยาการคำนวณ ม.4 จากหนังสือเรียนและคู่มือครู สสวท. โดยเฉพาะส่วน “การแก้ปัญหาและขั้นตอนวิธี” เช่น การกำหนดปัญหา การระบุอินพุต–เอาต์พุต และการออกแบบขั้นตอนวิธี [web:88][web:89][web:91][web:95][web:97].
+      </li>
+      <li>
+        ใช้สื่อและโครงสร้างเนื้อหาจากคอร์สวิทยาการคำนวณ ม.4 (เช่น แพลตฟอร์มของ สสวท. / Project14) เป็นฐานความรู้ ก่อนเสริมกิจกรรมเชิงรุกใน Moodle [web:86][web:91][web:95].
+      </li>
+    </ul>
+
+    <h3>2.2 ตัวอย่างผลลัพธ์การเรียนรู้ (Learning Outcomes)</h3>
+    <div class="lo-box">
+      <strong>ตัวอย่าง LOs หน่วย “การแก้ปัญหาและขั้นตอนวิธี”</strong>
+      <ul>
+        <li>อธิบายองค์ประกอบของปัญหา (อินพุต–เอาต์พุต เงื่อนไข) จากสถานการณ์ในชีวิตจริงได้</li>
+        <li>ออกแบบขั้นตอนวิธี/ผังงานสำหรับแก้ปัญหาอย่างน้อย 1 วิธี และอธิบายเหตุผลของการออกแบบได้</li>
+        <li>เปรียบเทียบและปรับปรุงขั้นตอนวิธีของตนเองและเพื่อนได้จากหลักเกณฑ์ที่กำหนด (เช่น จำนวนขั้นตอน ความชัดเจน ความถูกต้อง)</li>
+        <li>แสดงทักษะการคิดขั้นสูง เช่น การวิเคราะห์/ประเมินขั้นตอนวิธี ผ่านการอภิปรายและการสะท้อนคิดใน Moodle</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ออกแบบโครง Blended Learning บน Moodle -->
+  <section>
+    <h2>3. ออกแบบโครง Blended Learning บน Moodle</h2>
+
+    <h3>3.1 แบ่งโครงสร้างรายวิชาใน Moodle</h3>
+    <ul>
+      <li><strong>ส่วนที่ 1: พื้นฐานความรู้ (Online)</strong> – วิดีโอ/สไลด์จาก สสวท. หรือสื่อที่ครูจัดทำ, เอกสาร PDF, แบบฝึกหัดสั้น ๆ (Quiz) เพื่อปูพื้นเรื่องปัญหาและขั้นตอนวิธี [web:86][web:88][web:89][web:95].</li>
+      <li><strong>ส่วนที่ 2: กิจกรรมเชิงรุกแบบ PBL + GPAS</strong> – กิจกรรมในชั้นเรียนเชื่อมกับ Forum, Assignment, Workshop และ Quiz ใน Moodle เพื่อทำงานกับโจทย์ปัญหาจริง [web:83][web:90][web:93][web:98].</li>
+      <li><strong>ส่วนที่ 3: สะท้อนคิดและประเมินตนเอง</strong> – แบบประเมินออนไลน์, แบบสอบถามสะท้อนคิด, การโพสต์ Reflection ใน Forum เพื่อเก็บหลักฐานการคิดระดับสูง [web:83][web:93].</li>
+    </ul>
+
+    <h3>3.2 เชื่อมต่อห้องเรียนจริงกับออนไลน์</h3>
+    <div class="grid-two">
+      <div class="card-soft">
+        <strong>ในห้องเรียนจริง</strong>
+        <ul>
+          <li>นำเสนอปัญหา อภิปรายเบื้องต้น จัดกลุ่มนักเรียน ระดมความคิด และช่วยโค้ชระหว่างการออกแบบขั้นตอนวิธี</li>
+          <li>ใช้เวลาในห้องเรียนกับกิจกรรม Think–Pair–Share, การวาดผังงานบนกระดาน, การทดลองรันขั้นตอนวิธี</li>
+        </ul>
+      </div>
+      <div class="card-soft">
+        <strong>บน Moodle</strong>
+        <ul>
+          <li>ให้รายละเอียดโจทย์, อัปโหลดสื่อ, รับงาน, จัดการ peer‑assessment, quiz ก่อน–หลัง และเก็บ log</li>
+          <li>ใช้ Forum และ Workshop เป็นพื้นที่อภิปราย/แลกเปลี่ยน และฝึกการเขียนอธิบายอย่างเป็นระบบ</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- แม็ป GPAS 5 Steps + PBL กับกิจกรรมบน Moodle -->
+  <section>
+    <h2>4. แม็ป GPAS 5 Steps + PBL กับเครื่องมือบน Moodle</h2>
+
+    <h3>4.1 ภาพรวมการแม็ป</h3>
+    <p>
+      ใช้ขั้น GPAS 5 Steps เป็น “โครงกระบวนการคิด” และใช้ PBL เป็น “รูปแบบโจทย์” โดย Moodle ทำหน้าที่เป็นพื้นที่สำหรับรวบรวมหลักฐานการเรียนรู้ในแต่ละขั้น [web:81][web:82][web:83][web:90][web:93][web:98].
+    </p>
+
+    <div class="step-box">
+      <div class="step-title">Step 1: Gathering – ทำความเข้าใจปัญหา</div>
+      <ul>
+        <li>ครูตั้งโจทย์ปัญหาจริง เช่น การจัดตารางสอบ, การเรียงลำดับข้อมูล, การจัดคิวงานคอมพิวเตอร์</li>
+        <li>ให้นักเรียนตอบคำถามสั้น ๆ ผ่าน <strong>Choice / Questionnaire / Forum</strong> ใน Moodle เพื่อสะท้อนความเข้าใจปัญหาเบื้องต้น</li>
+        <li>อ้างอิงแนวทางจากแผน GPAS และงานวิจัยที่ใช้ GPAS ในการสอนวิทยาศาสตร์/เทคโนโลยี [web:81][web:82][web:83].</li>
+      </ul>
+    </div>
+
+    <div class="step-box">
+      <div class="step-title">Step 2: Processing – วิเคราะห์และวางแผนขั้นตอนวิธี</div>
+      <ul>
+        <li>ให้นักเรียนระบุอินพุต–เอาต์พุต เงื่อนไข และขั้นตอนย่อยของปัญหา ส่งงานผ่าน <strong>Assignment</strong> ในรูปตาราง/ผังงาน</li>
+        <li>ใช้ <strong>Workshop</strong> เพื่อให้เพื่อนตรวจงานและให้ข้อเสนอแนะตามเกณฑ์ (จำนวนขั้นตอน ความชัดเจน ความถูกต้อง) [web:83][web:93][web:98].</li>
+      </ul>
+    </div>
+
+    <div class="step-box">
+      <div class="step-title">Step 3: Applying & Constructing – ลงมือสร้างและทดสอบ</div>
+      <ul>
+        <li>ให้นักเรียนแปลงขั้นตอนวิธีเป็นโค้ด/รหัสเทียม ทดสอบกับกรณีตัวอย่าง แล้วแนบผล (สกรีนช็อต, ไฟล์โค้ด) ผ่าน <strong>Assignment</strong></li>
+        <li>ใช้ <strong>Quiz</strong> ที่วัดทักษะคิด เช่น ข้อสอบให้ทำนายผลลัพธ์ของขั้นตอนวิธี หรือเลือกขั้นตอนที่ถูกต้องตามเงื่อนไข [web:90][web:93][web:98].</li>
+      </ul>
+    </div>
+
+    <div class="step-box">
+      <div class="step-title">Step 4: Applying & Communication – นำเสนอและแลกเปลี่ยน</div>
+      <ul>
+        <li>ให้นักเรียนทำสไลด์/วิดีโอสั้นอธิบายเหตุผลที่เลือกขั้นตอนวิธี แล้วโพสต์ใน <strong>Forum</strong> หรือส่งเป็น Assignment</li>
+        <li>เพื่อนร่วมชั้นให้คำถาม/ข้อเสนอแนะผ่าน Forum เพื่อฝึกการอธิบายและโต้แย้งอย่างมีเหตุผล</li>
+      </ul>
+    </div>
+
+    <div class="step-box">
+      <div class="step-title">Step 5: Self‑Regulating – ประเมินและปรับปรุงตนเอง</div>
+      <ul>
+        <li>ให้นักเรียนทำแบบประเมินตนเองและกลุ่มผ่าน <strong>Feedback / Questionnaire</strong> ว่าอะไรที่ทำได้ดี และจะพัฒนาวิธีคิดอย่างไร [web:82][web:83][web:85].</li>
+        <li>ครูใช้ข้อมูลนี้สะท้อนกลับและวางแผนปรับกิจกรรมในรอบถัดไป เป็นวงจรพัฒนานวัตกรรมการสอน</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- มุมมองเชิงงานวิจัยและการพัฒนานวัตกรรม -->
+  <section>
+    <h2>5. มุมมองเชิงงานวิจัยและการสร้างนวัตกรรม</h2>
+
+    <h3>5.1 ตัวอย่างงานวิจัยที่ใช้ Blended PBL บน LMS</h3>
+    <ul>
+      <li>
+        งานวิจัยที่พัฒนาโมเดล blended problem‑based learning บน Moodle พบว่าช่วยเพิ่มทักษะการแก้ปัญหาและความสามารถในการคิดขั้นสูงของผู้เรียนอย่างมีนัยสำคัญ โดยเฉพาะเมื่อใช้กิจกรรมออนไลน์สนับสนุนการทำ PBL เป็นขั้นตอน [web:90][web:93][web:98].
+      </li>
+      <li>
+        งานศึกษาผลของ Blended PBL ในต่างประเทศยืนยันว่าการใช้ LMS (เช่น Moodle) ควบคู่กับกิจกรรมในห้องเรียน ช่วยให้ผู้เรียนมีส่วนร่วมสูงขึ้นและผลสัมฤทธิ์ด้านการคิดวิเคราะห์ดีขึ้น [web:87][web:90][web:93].
+      </li>
+    </ul>
+
+    <h3>5.2 ข้อเสนอสำหรับเค้าโครงนวัตกรรม/วิจัยของครู</h3>
+    <ul>
+      <li><strong>ชื่อเรื่อง (ตัวอย่าง)</strong> “การพัฒนารูปแบบการจัดการเรียนรู้แบบผสมผสานบน Moodle โดยใช้ปัญหาเป็นฐานตามกระบวนการ GPAS 5 Steps เพื่อเสริมสร้างความสามารถในการแก้ปัญหาและออกแบบขั้นตอนวิธีของนักเรียนชั้นมัธยมศึกษาปีที่ 4”.</li>
+      <li><strong>ตัวแปรที่ควรวัด</strong> ผลสัมฤทธิ์ทางการเรียน, ความสามารถในการแก้ปัญหา/ออกแบบขั้นตอนวิธี (ผ่านแบบทดสอบสถานการณ์และ Rubric), ทักษะคิดขั้นสูง (จากภารกิจใน Moodle), ความพึงพอใจและทัศนคติของผู้เรียน [web:88][web:89][web:92][web:93].</li>
+      <li><strong>ข้อมูลจาก Moodle</strong> คะแนนก่อน–หลัง, เวลาทำกิจกรรม, การเข้าร่วม Forum/Workshop, จำนวนครั้งส่งงาน สามารถใช้เป็นหลักฐานเชิงปริมาณประกอบการสรุปผลนวัตกรรม [web:93][web:98].</li>
+    </ul>
+
+    <div class="highlight">
+      แนะนำให้เริ่มจาก 1 หน่วยการเรียน (2–3 สัปดาห์) ทดลองใช้รูปแบบนี้ เก็บข้อมูล เบื้องต้น แล้วปรับปรุงเป็น “นวัตกรรมฉบับสมบูรณ์” ก่อนขยายไปทั้งรายวิชา
+    </div>
+  </section>
+
+  <!-- อ้างอิง -->
+  <section>
+    <h2>6. รายการอ้างอิง (พร้อมลิงก์)</h2>
+    <ol class="ref-list">
+      <li>
+        สถาบันส่งเสริมการสอนวิทยาศาสตร์และเทคโนโลยี (สสวท.). <em>คู่มือครู วิทยาการคำนวณ ม.4</em>.  
+        ตัวอย่างออนไลน์:  
+        - หนังสือเรียน/คู่มือครู: <a href="https://myipst.ipst.ac.th/baskets/Computer-M4" target="_blank">https://myipst.ipst.ac.th/baskets/Computer-M4</a> [web:91]  
+        - ตัวอย่างเล่มออนไลน์: <a href="https://pubhtml5.com/zftu/hfmu/basic/" target="_blank">https://pubhtml5.com/zftu/hfmu/basic/</a> [web:92]  
+        - คู่มือครูไฟล์ PDF (ตัวอย่าง สพฐ.): <a href="https://www.sesalpglpn.go.th/wp-content/uploads/2021/05/CS_Teacher_Guide_m4.pdf" target="_blank">CS_Teacher_Guide_m4.pdf</a> [web:97]
+      </li>
+      <li>
+        สื่อ/หลักสูตรออนไลน์ วิทยาการคำนวณ ม.4 (Adaptive / Project14).  
+        - คอร์สตัวอย่าง: <a href="https://lms.mooc.meca.in.th/courses/course-v1:IPST+CS-M4+IPST_000001/about" target="_blank">IPST CS-M4</a> [web:86]  
+        - สื่อ Project14: <a href="https://proj14.ipst.ac.th/m4-6-cs/m4-cs/" target="_blank">https://proj14.ipst.ac.th/m4-6-cs/m4-cs/</a> [web:95]
+      </li>
+      <li>
+        ตัวอย่างการจัดการเรียนรู้ด้วย GPAS 5 Steps.  
+        - แผน/แนวคิด GPAS 5 Steps: <a href="https://anyflip.com/xgbud/bnua/basic" target="_blank">ตัวอย่าง GPAS 5 Steps</a> [web:81]  
+        - ไอเดียแผน GPAS 5 Steps: <a href="https://inskru.com/idea/-OHHQZVDMSDGAM1txx-x/" target="_blank">Inskru GPAS Plan</a> [web:82]  
+        - แผนการจัดการเรียนรู้ด้วยกระบวนการเรียนรู้ 5 ขั้นตอน (5 STEPs/GPAS): <a href="http://www2.nmm.ac.th/web2559/group/Occupation/krutawee/%E0%B9%81%E0%B8%9C%E0%B8%995STEPs_%E0%B8%84%E0%B8%A3%E0%B8%B9%E0%B8%97%E0%B8%B5%E0%B9%88.pdf" target="_blank">5 STEPs Plan</a> [web:94]
+      </li>
+      <li>
+        ตัวอย่างงานวิจัยใช้ GPAS/PBL และ Blended Learning.  
+        - ชุดกิจกรรมการเรียนรู้ด้วย GPAS 5 Steps: <a href="http://ithesis-ir.su.ac.th/dspace/bitstream/123456789/3862/1/61263325.pdf" target="_blank">วิทยานิพนธ์ GPAS</a> [web:83]  
+        - Problem-Based Blended Learning Models in Vocational Education: <a href="https://www.ijiet.org/vol13/IJIET-V13N12-2011.pdf" target="_blank">IJIET Blended PBL</a> [web:90]  
+        - Developing Moodle in Problem-Based Learning to Improve Skills: <a href="https://eprints.unram.ac.id/9643/1/25905026.pdf" target="_blank">Developing Moodle in PBL</a> [web:98]  
+        - The Effectiveness of Moodle-Based Blended Learning: <a href="https://papers.iafor.org/wp-content/uploads/papers/ace2024/ACE2024_86999.pdf" target="_blank">ACE2024 Moodle-based Blended Learning</a> [web:93]
+      </li>
+      <li>
+        ข่าว/แนวนโยบาย GPAS 5 Steps ในโรงเรียนไทย.  
+        - ตัวอย่างการนำ GPAS 5 Steps เข้าสู่ห้องเรียน: <a href="https://www.facebook.com/groups/230138831709392/posts/1094447721945161/" target="_blank">โพสต์ สพฐ. GPAS 5 Steps</a> [web:96]
+      </li>
+    </ol>
+  </section>
+
+</main>
+
+<footer>
+  โค้ดหน้านี้สามารถบันทึกเป็นไฟล์ .html แล้วเปิดบนเบราว์เซอร์ หรือปรับแก้เพิ่มเติมเพื่อใช้เป็นแนวทางสร้างนวัตกรรมการสอน/ภาคผนวกงานวิจัยได้
+</footer>
+
+</body>
+</html>
+```
+
+[1](http://202.28.34.124/dspace/bitstream/123456789/979/1/55010563001.pdf)
